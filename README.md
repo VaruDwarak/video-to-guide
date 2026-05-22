@@ -78,16 +78,20 @@ The skill checks your dependencies on first run and tells you what to install.
 
 ## How screenshots are included in your guide
 
-Three options — you choose at the end:
+The skill produces an HTML file. You choose how screenshots are included — pick the option that fits how you want to share the guide.
 
-**Option A — GitHub repo (default)**
-Screenshots hosted on GitHub. Guide file is small (~7KB). Requires internet to view images. Best for web sharing.
+**Option 1 — Self-contained HTML file (recommended, no accounts needed)**
+The skill converts all screenshots into base64 and bakes them directly into the HTML file. No GitHub, no image host, no uploading anything. Just one `.html` file that works on any device with a browser — open it, email it, put it on USB.
 
-**Option B — Any image host**
-Upload screenshots to imgur, Cloudinary, or your own server. Same small file size. Good if you don't have a GitHub account.
+File size grows with screenshot count (~300-500KB per screenshot). A typical 6-15 step tutorial = 2-5MB — fine for email and any browser.
 
-**Option C — Built-in / offline**
-Screenshots baked directly into the HTML file. No internet needed — works offline, on USB, or as an email attachment. File is slightly larger (~2-3MB for 6 screenshots). Best for sending to clients or sharing in situations without reliable internet.
+> This is what we used when testing — a 7-min recording produced a complete guide in one 0.5MB file. No hosting needed.
+
+**Option 2 — HTML file + screenshots on GitHub**
+If you want to share the guide as a webpage, screenshots need to be hosted somewhere publicly accessible. This option uploads them to a free GitHub repo and the HTML links to those URLs. Guide file stays small (~7KB) but requires internet to load images. Requires a GitHub account.
+
+**Option 3 — HTML file + screenshots on any image host**
+Same as Option 2 but no GitHub account needed. Upload screenshots to any free image host (imgur.com, Cloudinary, your own server) and the HTML links to those URLs.
 
 ---
 
