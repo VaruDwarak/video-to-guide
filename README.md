@@ -147,7 +147,7 @@ Every guide the skill produces has:
 
 ## Built with Hermes
 
-This skill was built by describing a process to Hermes Agent in plain English — not coded manually. Tested on a real 7-minute screen recording. Output: a complete HTML guide in ~10 minutes.
+This skill was built by describing a process to Hermes Agent in plain English — not coded manually. Tested on real recordings (7-min and 20-min). Output: a complete HTML guide in ~10 minutes.
 
 ---
 
